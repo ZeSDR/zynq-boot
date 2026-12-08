@@ -1,0 +1,8 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+*.log
+
+# An agent's local settings and notes.
+.claude/

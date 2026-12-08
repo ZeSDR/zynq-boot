@@ -1,0 +1,2 @@
+# bootgen.py reads its layout files with PyYAML.
+PyYAML       == 6.0.4

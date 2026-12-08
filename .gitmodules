@@ -1,0 +1,4 @@
+[submodule "target/zynq-boot/src/3rdparty/embeddedsw"]
+	path = target/zynq-boot/src/3rdparty/embeddedsw
+	url = https://github.com/Xilinx/embeddedsw.git
+	shallow = true
